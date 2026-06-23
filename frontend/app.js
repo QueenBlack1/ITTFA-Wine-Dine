@@ -1,4 +1,3 @@
-
 const links = document.querySelectorAll("a[href^='#']");
 const hero = document.querySelector(".hero");
 const sections = document.querySelectorAll(".section");
@@ -47,7 +46,7 @@ window.addEventListener("load", () => {
   const hash = window.location.hash.replace("#", "");
   showSection(hash || "home");
 });
-fetch("menu.json")
+fetch("https://railway.app")
   .then(res => res.json())
   .then(data => {
     const container = document.getElementById("menu-container");
@@ -68,15 +67,15 @@ document.getElementById("reservationForm").addEventListener("submit", function(e
   e.preventDefault();
 
   const data = {
-    name: this.name.value,
-    email: this.email.value,
-    phone: this.phone.value,
-    guests: this.guests.value,
-    date: this.date.value,
-    time: this.time.value
+    name: document.getElementById ("name").value,
+    email: documents.getElementById("email").value,
+    phone: documents.getElementById("phone").value,
+    guests:documents.getElementById("guests").value,
+    date:  documents.getElementByI("date").value,
+    time:  documents.getElementById("time").value
   };
 
-  fetch("php/create_reservation.php", {
+  fetch("https://railway.app", {
     method: "POST",
     headers: {
       "Content-Type": "application/json"
